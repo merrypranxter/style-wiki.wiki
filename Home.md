@@ -1,12 +1,7 @@
 ![repoalchemist_psychedelic_pop_style_garbage-enlightenment-style_vintage_blacklight_poster_style_merry-style_fantastic_planet_style_1_2026-03-20T19-32-45](https://github.com/user-attachments/assets/e687ed00-18c1-4bbc-bf2c-236c6599a4c0)
 
-![repoalchemist_psychedelic_pop_style_ghost-erowid-cosmology_1_2026-03-20T18-54-05](https://github.com/user-attachments/assets/99656c75-2daa-4758-841d-f5ceb0bd097b)
-![repoalchemist_ghost-erowid-cosmology_psychedelic_pop_style_1_2026-03-20T20-04-11](https://github.com/user-attachments/assets/f9ab7e6e-1668-4e96-b704-634d199d97fb)
-![repoalchemist_psychedelic_pop_style_ghost-erowid-cosmology_1_2026-03-20T18-38-49](https://github.com/user-attachments/assets/8d235c3a-3feb-4ae3-a24f-eddd46587019)
-![repoalchemist_psychedelic_pop_style_ghost-erowid-cosmology_1_2026-03-20T18-47-49](https://github.com/user-attachments/assets/a98640f7-0a56-4c83-bfb5-daf6ad83a793)
-![repoalchemist_psychedelic_pop_style_lovecraft_os_1_2026-03-20T18-24-37](https://github.com/user-attachments/assets/5a40068e-a217-40e1-a357-93b4bd5c054f)
-![repoalchemist_psychedelic_pop_style_lovecraft_os_1_2026-03-20T18-13-17](https://github.com/user-attachments/assets/31b82269-a178-4ea5-b5c5-55b1e87d4921)
-![repoalchemist_psychedelic_pop_style_1_2026-03-20T15-46-33](https://github.com/user-attachments/assets/c3e86d2f-89cf-4be7-96ba-f580ee9bfd5c)
+[![repoalchemist_garbage-enlightenment-style_1_2026-03-20T19-07-11](https://github.com/user-attachments/assets/3b47bf98-3ffa-4903-8cf5-792227a10549)
+](url)
 
 ![repoalchemist_garbage-enlightenment-style_1_2026-03-20T19-07-11](https://github.com/user-attachments/assets/0c14ed7c-0a84-4d87-b16a-a8eed240fded)
 ![repoalchemist_lovecraft_os_garbage-enlightenment-style_4_2026-03-20T18-33-37](https://github.com/user-attachments/assets/c99572e6-623e-4680-befb-430312ee2795)
